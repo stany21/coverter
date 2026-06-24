@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+label{
+    font-family:Montserrat;
+    margin-bottom: 10px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+
+input[type="number"]{
+    height:50px;
+}
+
+
+select{
+     height:50px;
+     font-family:Montserrat;
+    font-size: 24px;
+}
+
+select option[value="Fahrenheit"]{
+     height:50px;
+     font-family:Montserrat;
+    font-size: 24px;
+    font-weight:bold;
+
+}
+
+
+select option[value="Celsius"]{
+     height:50px;
+     font-family:Montserrat;
+    font-size: 24px;
+    font-weight:bold;
+
+}
+
+#buttonbtn{
+    height:50px;
+    font-family:Montserrat;
+    font-size: 24px;
+    font-weight:bold;
+}
